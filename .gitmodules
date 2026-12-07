@@ -1,0 +1,3 @@
+[submodule "module-04-mcp-and-tool-integration/topic-4.2-building-an-mcp-server/code/expense-tracker-mcp"]
+	path = module-04-mcp-and-tool-integration/topic-4.2-building-an-mcp-server/code/expense-tracker-mcp
+	url = https://github.com/AdarshChaudhary03/expense-tracker-mcp.git

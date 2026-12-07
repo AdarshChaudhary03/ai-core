@@ -1,0 +1,98 @@
+# Simple Example Requirements Files
+
+## File: requirements.txt (TODO App)
+
+```
+A simple TODO application where users can:
+- Create tasks with title and description
+- Mark tasks as complete
+- Delete tasks
+- Filter tasks by status (pending, completed)
+- Search tasks by keyword
+- View task details
+- Edit task information
+- Set task priority levels
+- Assign due dates to tasks
+
+The application should have:
+- User-friendly interface
+- Real-time updates
+- Data persistence with database
+- RESTful API backend
+- Mobile responsive design
+```
+
+## File: requirements.txt (E-Commerce)
+
+```
+Build an e-commerce platform with the following features:
+- Product catalog with categories
+- User registration and authentication
+- Shopping cart functionality
+- Order management and tracking
+- Product reviews and ratings
+- Search and filter products
+- Inventory management
+- Payment processing
+- Order history for users
+- Admin dashboard for product management
+- Wishlist feature
+- Product images and descriptions
+
+Technology requirements:
+- Backend should be scalable
+- Database should handle transactions
+- API should be RESTful
+- Frontend should be responsive
+- Include data validation
+```
+
+## File: requirements.txt (Blog/CMS)
+
+```
+Create a blog content management system with:
+- Beautiful blog post creation and editing
+- Author profiles and bio
+- Comment system with moderation
+- Tags and categories for blog posts
+- Search functionality
+- Featured posts section
+- Author dashboard to manage posts
+- Draft and published status
+- Social media sharing buttons
+- RSS feed generation
+- Newsletter subscription capability
+- Admin panel for site management
+- SEO optimization features
+
+The system should support:
+- Rich text editing for posts
+- Image uploads and galleries
+- Multiple user roles (admin, author, editor)
+- Post scheduling and automation
+- Analytics and statistics
+```
+
+---
+
+## How to Use These Examples
+
+1. Copy one of the above requirements text
+2. Save it to a file (e.g., `requirements.txt`)
+3. Run the orchestrator:
+
+```bash
+cd engineering_team
+python main.py ../requirements.txt my_app_name
+```
+
+The system will automatically:
+- Parse the requirements
+- Generate architecture design
+- Create frontend components
+- Create backend API structure
+- Generate database schema
+- Create documentation
+- Generate testing plan
+
+All output will be in `generated_apps/my_app_name/`

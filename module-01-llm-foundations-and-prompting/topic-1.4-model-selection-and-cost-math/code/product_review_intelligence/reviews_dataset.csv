@@ -1,0 +1,17 @@
+product_id,product_name,reviewer,rating,review_text,date
+P001,Wireless Headphones,John M,5,"Amazing sound quality and battery life lasts forever! Highly recommend.",2024-01-15
+P001,Wireless Headphones,Sarah K,3,"Good sound but the noise cancellation isn't as good as expected. Still decent.",2024-01-18
+P001,Wireless Headphones,Mike T,2,"Battery died after 2 months. Terrible customer service. Don't buy!",2024-01-20
+P002,USB-C Cable,Emma L,4,"Solid cable, charges fast. Only issue is it frays a bit after heavy use.",2024-02-01
+P002,USB-C Cable,David R,5,"Best cable I've owned. Durable and fast charging. Worth every penny!",2024-02-05
+P002,USB-C Cable,Lisa H,1,"Stopped working after a week. Complete waste of money.",2024-02-10
+P003,Laptop Stand,Alex P,5,"Perfect height adjustment! Works great with my setup. Highly stable.",2024-02-15
+P003,Laptop Stand,Nina V,4,"Good quality stand. Wish it had more adjustability though.",2024-02-18
+P004,Mechanical Keyboard,Tom D,5,"Typing experience is incredible! Build quality is exceptional. Love it!",2024-03-01
+P004,Mechanical Keyboard,Chris J,2,"Too loud for office use and keys started sticking after a month.",2024-03-05
+P004,Mechanical Keyboard,Paul W,4,"Great keyboard overall. Switches are responsive. Would prefer quieter version.",2024-03-10
+P005,Monitor Light,Rachel M,4,"Reduces eye strain significantly. Good brightness and hue control.",2024-03-15
+P005,Monitor Light,Kevin B,3,"Works fine but setup was confusing. Documentation could be better.",2024-03-18
+P006,Webcam,Julia E,5,"Crystal clear video quality. Perfect for streaming and video calls!",2024-03-20
+P006,Webcam,Mark S,2,"Focus keeps drifting during calls. Not worth the price.",2024-03-25
+P006,Webcam,Sophie T,4,"Good quality video. Easy to setup. Minor issues with auto-focus.",2024-03-28
